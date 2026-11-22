@@ -16,7 +16,7 @@ Boot Magic (`BMAGIC.EXE`, about 64 KB) edits the boot menu of MS-DOS 6 and later
 
 ## Installation
 
-- **With DOSINST**: install `BMAGIC` from the [DOSINST](https://git.teletypegames.org/dos/dosinst) program store. With the default `DEST`, it goes to `C:\APPS\BMAGIC`. An update keeps the backups (DOSINST keeps files it did not install); removing it with DOSINST deletes the folder, the backups too.
+- **With WEDOS**: install `BMAGIC` from the [WEDOS](https://git.teletypegames.org/dos/we-dos) program store. With the default `DEST`, it goes to `C:\APPS\BMAGIC`. An update keeps the backups (WEDOS keeps files it did not install); removing it with WEDOS deletes the folder, the backups too.
 - **By hand**: copy `BMAGIC.EXE` to any folder, for example `C:\APPS\BMAGIC\`.
 
 Then start it with `C:\APPS\BMAGIC\BMAGIC`, or add the folder to the `PATH` and type `BMAGIC`.
@@ -104,7 +104,7 @@ F1 shows them all.
 
 ## Structure
 
-The layers and the rules of the code are the same as in [GMENU](https://git.teletypegames.org/dos/gmenu) and [DOSINST](https://git.teletypegames.org/dos/dosinst) (see `SOURCE/lib/README.md`; `SOURCE/lib/tools/check_layers.py` checks the includes):
+The layers and the rules of the code are the same as in [GMENU](https://git.teletypegames.org/dos/gmenu) and [WEDOS](https://git.teletypegames.org/dos/we-dos) (see `SOURCE/lib/README.md`; `SOURCE/lib/tools/check_layers.py` checks the includes):
 
 | Folder | Layer |
 |---|---|
@@ -115,7 +115,7 @@ The layers and the rules of the code are the same as in [GMENU](https://git.tele
 | `SOURCE/view` | Drawing the pages. |
 | `SOURCE/platform` | `BootSystem`: the boot drive, file attributes, the date and time, and their DOS implementation. |
 | `SOURCE/app` | `runBmagic` puts the layers together. The seven `TextFile`s (17 KB each) are allocated one by one. |
-| `SOURCE/lib` | DOSLIB, shared with GMENU and DOSINST. |
+| `SOURCE/lib` | DOSLIB, shared with GMENU and WEDOS. |
 
 `SOURCE/lib` is a git subtree of [DOSLIB](https://git.teletypegames.org/dos/doslib) (see `SOURCE/lib/README.md` for pulling its changes).
 
@@ -140,7 +140,7 @@ The unit tests run every layer above the platform on an in-memory disk: the menu
 
 ## Releases
 
-Woodpecker (`.woodpecker.yaml`, a `platform: dos` marker) runs the pipeline the WarpEngine of teletypegames.org serves, with the commands of the [dos-tools](https://git.teletypegames.org/build/dos-tools) builder image (Open Watcom, DOSBox Staging, Wine, clang-format): on every push `dos-check` (the code style, the layers and the unit tests), `dos-build` (`SOURCE/build.sh`) and `dos-test` (`SOURCE/test/run.py`, the DOSBox tests). The `vX.Y.Z` tag of a release publishes a Gitea release with `RELEASE_NOTES.md`, `BMAGIC-vX.Y.Z.zip` and `BMAGIC.EXE`, and publishes the release to the WarpEngine catalog, whose DOS shelf is the DOSINST store: the engine puts `BMAGIC` there (with an `INFO.INI` and a `FILES.LST`). What a release holds is the `dos` block of `metadata.json`.
+Woodpecker (`.woodpecker.yaml`, a `platform: dos` marker) runs the pipeline the WarpEngine of teletypegames.org serves, with the commands of the [dos-tools](https://git.teletypegames.org/build/dos-tools) builder image (Open Watcom, DOSBox Staging, Wine, clang-format): on every push `dos-check` (the code style, the layers and the unit tests), `dos-build` (`SOURCE/build.sh`) and `dos-test` (`SOURCE/test/run.py`, the DOSBox tests). The `vX.Y.Z` tag of a release publishes a Gitea release with `RELEASE_NOTES.md`, `BMAGIC-vX.Y.Z.zip` and `BMAGIC.EXE`, and publishes the release to the WarpEngine catalog, whose DOS shelf is the WEDOS store: the engine puts `BMAGIC` there (with an `INFO.INI` and a `FILES.LST`). What a release holds is the `dos` block of `metadata.json`.
 
 A release is a raised version: raise `version` in `metadata.json` together with `Version` in `SOURCE/app/version.h` (the two have to match), and push it to master. The pipeline tags the commit `vX.Y.Z` itself, and that tag's pipeline makes the release. A push that leaves the version as it is only builds and tests; a tag made by hand still works, but has to match the version. Off master a push builds a `dev-` version, which never reaches the store.
 
