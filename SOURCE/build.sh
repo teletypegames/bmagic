@@ -18,7 +18,7 @@ rm -rf "$OBJ"
 mkdir -p "$OBJ"
 
 LIB="lib/core/str.cpp lib/core/ini.cpp lib/core/text.cpp lib/platform/file_system.cpp lib/platform/dos/dos_text_output.cpp
-     lib/platform/dos/dos_file_system.cpp lib/platform/dos/dos_screen.cpp lib/platform/dos/bios_keyboard.cpp
+     lib/platform/watcom/dos_file_system.cpp lib/platform/dos/dos_screen.cpp lib/platform/dos/bios_keyboard.cpp
      lib/platform/dos/dos_speaker.cpp lib/ui/canvas.cpp lib/ui/list_cursor.cpp
      lib/testing/scripted_keyboard.cpp lib/testing/screen_dump.cpp"
 SRC="platform/dos/dos_boot_system.cpp
