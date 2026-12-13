@@ -9,7 +9,7 @@
 #ifndef BMAGIC_CONTROLLER_LINES_CONTROLLER_H
 #define BMAGIC_CONTROLLER_LINES_CONTROLLER_H
 
-#include "../lib/ui/list_cursor.h"
+#include "../lib/doslib/ui/list_cursor.h"
 #include "../model/limits.h"
 
 class BootMenu;

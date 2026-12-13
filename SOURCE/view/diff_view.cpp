@@ -4,8 +4,8 @@
 #include "colors.h"
 #include "diff_view.h"
 #include "frame.h"
-#include "../lib/core/str.h"
-#include "../lib/ui/canvas.h"
+#include "../lib/doslib/core/str.h"
+#include "../lib/doslib/ui/canvas.h"
 #include "../model/text_diff.h"
 
 enum { NewCol = 6, MarkCol = 11, TextCol = 13 };

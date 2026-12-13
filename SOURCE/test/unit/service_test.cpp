@@ -1,8 +1,8 @@
 #include <string.h>
 
 #include "fakes.h"
-#include "../../lib/testing/host/fake_file_system.h"
-#include "../../lib/testing/host/minitest.h"
+#include "../../lib/doslib/testing/host/fake_file_system.h"
+#include "../../lib/doslib/testing/host/minitest.h"
 #include "../../model/backup_list.h"
 #include "../../model/boot_docs.h"
 #include "../../model/text_file.h"

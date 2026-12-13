@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "drive_boot_file_repository.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/boot_file.h"
 
 DriveBootFileRepository::DriveBootFileRepository( FileSystem &fs, char drive ) : fs_( fs ), drive_( drive ) {}

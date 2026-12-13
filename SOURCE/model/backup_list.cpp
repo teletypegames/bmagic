@@ -1,8 +1,8 @@
 #include <string.h>
 
 #include "backup_list.h"
-#include "../lib/core/ini.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/ini.h"
+#include "../lib/doslib/core/str.h"
 
 static char *twoDigits( char *d, unsigned n ) {
   *d++ = (char)( '0' + n / 10 % 10 );

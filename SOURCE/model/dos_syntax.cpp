@@ -2,7 +2,7 @@
 #include <string.h>
 
 #include "dos_syntax.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 static bool isBlank( char c ) {
   return c == ' ' || c == '\t';

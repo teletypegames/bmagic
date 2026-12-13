@@ -2,8 +2,8 @@
 #include <string.h>
 
 #include "line_input.h"
-#include "../lib/platform/speaker.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/platform/speaker.h"
+#include "../lib/doslib/ui/keys.h"
 
 LineInput::LineInput( Speaker &speaker )
   : speaker_( speaker ), text_( NULL ), max_( 0 ), width_( 1 ), pos_( 0 ), scroll_( 0 ) {}

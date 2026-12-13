@@ -4,7 +4,7 @@
 #include "boot_menu.h"
 #include "dos_syntax.h"
 #include "text_file.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 BootMenu::BootMenu() {
   reset();

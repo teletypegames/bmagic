@@ -1,5 +1,5 @@
 /*
-   The keys BMAGIC uses beyond lib/ui/keys.h. Ctrl+Up / Ctrl+Down come only from the
+   The keys BMAGIC uses beyond lib/doslib/ui/keys.h. Ctrl+Up / Ctrl+Down come only from the
    enhanced keyboard functions of the BIOS, which DOSLIB does not use: moving is
    Ctrl+PgUp / Ctrl+PgDn, and the Ctrl+arrows work where they arrive.
 */

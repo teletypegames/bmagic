@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "backup_service.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 #include "../model/backup_list.h"
 #include "../model/boot_docs.h"
 #include "../model/limits.h"

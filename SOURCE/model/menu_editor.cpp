@@ -7,7 +7,7 @@
 #include "limits.h"
 #include "menu_editor.h"
 #include "text_file.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 /* Inserts lines from one place on: new text, or copies of lines of the same file
    (numbered as before the first insert). */

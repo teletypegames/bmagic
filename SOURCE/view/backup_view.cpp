@@ -3,8 +3,8 @@
 #include "backup_view.h"
 #include "colors.h"
 #include "frame.h"
-#include "../lib/ui/canvas.h"
-#include "../lib/ui/list_cursor.h"
+#include "../lib/doslib/ui/canvas.h"
+#include "../lib/doslib/ui/list_cursor.h"
 #include "../model/backup_list.h"
 #include "../model/boot_file.h"
 

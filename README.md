@@ -104,7 +104,7 @@ F1 shows them all.
 
 ## Structure
 
-The layers and the rules of the code are the same as in [GMENU](https://git.teletypegames.org/dos/gmenu) and [WEDOS](https://git.teletypegames.org/dos/we-dos) (see `SOURCE/lib/README.md`; `SOURCE/lib/tools/check_layers.py` checks the includes):
+The layers and the rules of the code are the same as in [GMENU](https://git.teletypegames.org/dos/gmenu) and [WEDOS](https://git.teletypegames.org/dos/we-dos) (see `SOURCE/lib/doslib/README.md`; `SOURCE/lib/doslib/tools/check_layers.py` checks the includes):
 
 | Folder | Layer |
 |---|---|
@@ -115,9 +115,9 @@ The layers and the rules of the code are the same as in [GMENU](https://git.tele
 | `SOURCE/view` | Drawing the pages. |
 | `SOURCE/platform` | `BootSystem`: the boot drive, file attributes, the date and time, and their DOS implementation. |
 | `SOURCE/app` | `runBmagic` puts the layers together. The seven `TextFile`s (17 KB each) are allocated one by one. |
-| `SOURCE/lib` | DOSLIB, shared with GMENU and WEDOS. |
+| `SOURCE/lib/doslib` | DOSLIB, shared with GMENU and WEDOS. |
 
-`SOURCE/lib` is a git subtree of [DOSLIB](https://git.teletypegames.org/dos/doslib) (see `SOURCE/lib/README.md` for pulling its changes).
+`SOURCE/lib/doslib` is [DOSLIB](https://git.teletypegames.org/libs/doslib), a git subtree at a tagged version (`ttg-lib update doslib <tag>`, see `SOURCE/lib/doslib/README.md`).
 
 ## Building
 

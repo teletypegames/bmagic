@@ -5,7 +5,8 @@
 # test/run.py) into build/.
 set -e
 cd "$(dirname "$0")"
-. lib/tools/watcom.sh
+. lib/doslib/doslib.sh
+. "$DOSLIB_WATCOM_SH"
 
 OBJ=build
 OUT=..
@@ -17,10 +18,10 @@ fi
 rm -rf "$OBJ"
 mkdir -p "$OBJ"
 
-LIB="lib/core/str.cpp lib/core/ini.cpp lib/core/text.cpp lib/platform/file_system.cpp lib/platform/dos/dos_text_output.cpp
-     lib/platform/watcom/dos_file_system.cpp lib/platform/dos/dos_screen.cpp lib/platform/dos/bios_keyboard.cpp
-     lib/platform/dos/dos_speaker.cpp lib/ui/canvas.cpp lib/ui/list_cursor.cpp
-     lib/testing/scripted_keyboard.cpp lib/testing/screen_dump.cpp"
+LIB="$DOSLIB/core/str.cpp $DOSLIB/core/ini.cpp $DOSLIB/core/text.cpp $DOSLIB/platform/file_system.cpp $DOSLIB/platform/dos/dos_text_output.cpp
+     $DOSLIB/platform/watcom/dos_file_system.cpp $DOSLIB/platform/dos/dos_screen.cpp $DOSLIB/platform/dos/bios_keyboard.cpp
+     $DOSLIB/platform/dos/dos_speaker.cpp $DOSLIB/ui/canvas.cpp $DOSLIB/ui/list_cursor.cpp
+     $DOSLIB/testing/scripted_keyboard.cpp $DOSLIB/testing/screen_dump.cpp"
 SRC="platform/dos/dos_boot_system.cpp
      model/boot_file.cpp model/text_file.cpp model/dos_syntax.cpp model/boot_menu.cpp model/menu_editor.cpp
      model/startup_options.cpp model/text_diff.cpp model/backup_list.cpp model/line_rows.cpp

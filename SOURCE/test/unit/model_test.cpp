@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "fakes.h"
-#include "../../lib/testing/host/minitest.h"
+#include "../../lib/doslib/testing/host/minitest.h"
 #include "../../model/backup_list.h"
 #include "../../model/boot_file.h"
 #include "../../model/boot_menu.h"

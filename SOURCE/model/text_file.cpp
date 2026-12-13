@@ -1,7 +1,7 @@
 #include <string.h>
 
 #include "text_file.h"
-#include "../lib/core/sort.h"
+#include "../lib/doslib/core/sort.h"
 
 TextFile::TextFile() {
   clear();

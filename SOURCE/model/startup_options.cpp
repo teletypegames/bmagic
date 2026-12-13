@@ -5,7 +5,7 @@
 #include "limits.h"
 #include "startup_options.h"
 #include "text_file.h"
-#include "../lib/core/str.h"
+#include "../lib/doslib/core/str.h"
 
 static const char *const Keys[OptionCount] = { "BootMenu", "BootMenuDefault", "BootMenuDelay", "BootGUI",
                                                "Logo",     "BootKeys" };

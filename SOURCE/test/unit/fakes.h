@@ -7,8 +7,8 @@
 
 #include <string.h>
 
-#include "../../lib/platform/speaker.h"
-#include "../../lib/platform/text_output.h"
+#include "../../lib/doslib/platform/speaker.h"
+#include "../../lib/doslib/platform/text_output.h"
 #include "../../platform/boot_system.h"
 
 class FakeBootSystem : public BootSystem {

@@ -3,10 +3,10 @@
 
 #include "fakes.h"
 #include "../../app/bmagic.h"
-#include "../../lib/testing/host/fake_file_system.h"
-#include "../../lib/testing/host/memory_screen.h"
-#include "../../lib/testing/host/minitest.h"
-#include "../../lib/testing/scripted_keyboard.h"
+#include "../../lib/doslib/testing/host/fake_file_system.h"
+#include "../../lib/doslib/testing/host/memory_screen.h"
+#include "../../lib/doslib/testing/host/minitest.h"
+#include "../../lib/doslib/testing/scripted_keyboard.h"
 
 /* When the keys run out the screen is kept, then Esc and N follow until the program
    ends (N quits without saving at the question). */

@@ -1,6 +1,6 @@
 #include "list_keys.h"
-#include "../lib/ui/keys.h"
-#include "../lib/ui/list_cursor.h"
+#include "../lib/doslib/ui/keys.h"
+#include "../lib/doslib/ui/list_cursor.h"
 
 bool moveInList( ListCursor &cursor, unsigned key ) {
   if ( !isExtendedKey( key ) ) return false;

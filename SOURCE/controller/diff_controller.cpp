@@ -2,9 +2,9 @@
 #include <string.h>
 
 #include "diff_controller.h"
-#include "../lib/core/str.h"
-#include "../lib/platform/keyboard.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/core/str.h"
+#include "../lib/doslib/platform/keyboard.h"
+#include "../lib/doslib/ui/keys.h"
 #include "../model/boot_docs.h"
 #include "../model/text_diff.h"
 #include "../service/backup_service.h"

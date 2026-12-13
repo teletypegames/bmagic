@@ -1,8 +1,8 @@
 #include <stddef.h>
 
 #include "form_controller.h"
-#include "../lib/platform/keyboard.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/platform/keyboard.h"
+#include "../lib/doslib/ui/keys.h"
 
 FormController::FormController( FormView &view, Keyboard &keyboard, LineInput &input )
   : view_( view ), keyboard_( keyboard ), input_( input ), fields_( NULL ) {}

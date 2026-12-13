@@ -2,7 +2,7 @@
 #include <string.h>
 
 #include "frame.h"
-#include "../lib/ui/canvas.h"
+#include "../lib/doslib/ui/canvas.h"
 
 enum { Cols = Canvas::Cols };
 static const unsigned char AttrBar = 0x70;

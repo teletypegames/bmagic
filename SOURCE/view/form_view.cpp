@@ -3,7 +3,7 @@
 #include "colors.h"
 #include "form_view.h"
 #include "frame.h"
-#include "../lib/ui/canvas.h"
+#include "../lib/doslib/ui/canvas.h"
 
 enum { Left = 4, Right = 75, LabelCol = 7, ValueCol = 24 };
 

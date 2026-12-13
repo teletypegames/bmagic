@@ -1,8 +1,8 @@
 #include <string.h>
 
 #include "folder_backup_repository.h"
-#include "../../lib/core/str.h"
-#include "../../lib/platform/file_system.h"
+#include "../../lib/doslib/core/str.h"
+#include "../../lib/doslib/platform/file_system.h"
 #include "../../model/backup_list.h"
 #include "../../model/boot_file.h"
 #include "../../model/limits.h"

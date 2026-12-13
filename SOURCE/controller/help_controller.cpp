@@ -1,6 +1,6 @@
 #include "help_controller.h"
-#include "../lib/platform/keyboard.h"
-#include "../lib/ui/keys.h"
+#include "../lib/doslib/platform/keyboard.h"
+#include "../lib/doslib/ui/keys.h"
 #include "../view/frame.h"
 #include "../view/help_view.h"
 
