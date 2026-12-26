@@ -88,6 +88,8 @@ struct Texts {
   bool allocate() {
     bool ok = true;
     for ( int i = 0; i < 2 * BootFileCount + 1; i++ ) {
+      /* Once, at the start: one array of them would not fit in a segment. */
+      // ast-grep-ignore
       all[i] = new TextFile;
       ok = ok && all[i] != NULL;
     }
